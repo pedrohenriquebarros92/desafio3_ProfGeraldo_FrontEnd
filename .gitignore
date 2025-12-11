@@ -1,0 +1,5 @@
+node_modules/
+.expo/          # Cache do Expo
+android/        # Build Android
+ios/            # Build iOS
+.env            # Variáveis
